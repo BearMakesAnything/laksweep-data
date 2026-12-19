@@ -1,7 +1,142 @@
 {
-  "updated_at": "2026-12-18T21:17:23.335Z",
-  "count": 1841,
+  "updated_at": "2026-12-19T19:51:02.691Z",
+  "count": 1848,
   "results": [
+    {
+      "id": "mahajana-sampatha_6406",
+      "agency": "NLB",
+      "slug": "mahajana-sampatha",
+      "name_si": "මහජන සම්පත",
+      "name_en": "Mahajana Sampatha",
+      "draw_no": "6406",
+      "draw_date": "2026-12-19",
+      "letter": "Z",
+      "numbers": [
+        "1",
+        "8",
+        "7",
+        "7",
+        "1",
+        "0"
+      ],
+      "super_ball": "",
+      "jackpot": "රු. 25,000,000"
+    },
+    {
+      "id": "govisetha_4648",
+      "agency": "NLB",
+      "slug": "govisetha",
+      "name_si": "ගොවිසෙත",
+      "name_en": "Govisetha",
+      "draw_no": "4648",
+      "draw_date": "2026-12-19",
+      "letter": "Y",
+      "numbers": [
+        "5",
+        "18",
+        "57",
+        "76"
+      ],
+      "super_ball": "",
+      "jackpot": "රු. 60,000,000"
+    },
+    {
+      "id": "mega-power_2754",
+      "agency": "NLB",
+      "slug": "mega-power",
+      "name_si": "මෙගා පවර්",
+      "name_en": "Mega Power",
+      "draw_no": "2754",
+      "draw_date": "2026-12-19",
+      "letter": "Z",
+      "numbers": [
+        "12",
+        "52",
+        "61",
+        "75",
+        "77"
+      ],
+      "super_ball": "12",
+      "jackpot": "රු. 234,500,000"
+    },
+    {
+      "id": "dhana-nidhanaya_2436",
+      "agency": "NLB",
+      "slug": "dhana-nidhanaya",
+      "name_si": "ධන නිධානය",
+      "name_en": "Dhana Nidhanaya",
+      "draw_no": "2436",
+      "draw_date": "2026-12-19",
+      "letter": "I",
+      "numbers": [
+        "21",
+        "51",
+        "63",
+        "73"
+      ],
+      "super_ball": "",
+      "jackpot": "රු. 80,000,000"
+    },
+    {
+      "id": "handahana_1715",
+      "agency": "NLB",
+      "slug": "handahana",
+      "name_si": "හඳහන",
+      "name_en": "Handahana",
+      "draw_no": "1715",
+      "draw_date": "2026-12-19",
+      "letter": "SCORPIO",
+      "numbers": [
+        "9",
+        "10",
+        "28",
+        "54"
+      ],
+      "super_ball": "",
+      "jackpot": "රු. 10,000,000"
+    },
+    {
+      "id": "ada-sampatha_0981",
+      "agency": "NLB",
+      "slug": "ada-sampatha",
+      "name_si": "අද සම්පත",
+      "name_en": "Ada Sampatha",
+      "draw_no": "0981",
+      "draw_date": "2026-12-19",
+      "letter": "",
+      "numbers": [
+        "1",
+        "0",
+        "7",
+        "1",
+        "0",
+        "7",
+        "7",
+        "1",
+        "0",
+        "Z"
+      ],
+      "super_ball": "",
+      "jackpot": "රු. 15,000,000"
+    },
+    {
+      "id": "nlb-jaya_0674",
+      "agency": "NLB",
+      "slug": "nlb-jaya",
+      "name_si": "NLB ජය",
+      "name_en": "NLB Jaya",
+      "draw_no": "0674",
+      "draw_date": "2026-12-19",
+      "letter": "S",
+      "numbers": [
+        "3",
+        "1",
+        "8",
+        "4"
+      ],
+      "super_ball": "",
+      "jackpot": "රු. 10,000,000"
+    },
     {
       "id": "mahajana-sampatha_6405",
       "agency": "NLB",
